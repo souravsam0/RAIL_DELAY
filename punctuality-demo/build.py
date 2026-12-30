@@ -68,7 +68,7 @@ def generate():
  print(total,'station visits verified',len(index),'trains',flush=True)
 if '--fast' not in sys.argv:generate()
 html=(here/'template.html').read_text('utf-8-sig').replace('/*STYLE*/',(here/'style.css').read_text('utf-8-sig')).replace('/*SCRIPT*/',(here/'app.js').read_text('utf-8-sig')).replace('/*DATA*/',(cache/'data.json').read_text('utf8')).replace('COVER_IMG','data:image/png;base64,'+b64((root/'tmp/slides/cover.png').read_bytes()))
-target=root/'On Time for Whom - Interactive Demo.html'
+target=root/'demo/rail_punctuality_demo.html'
 target.write_text(html,'utf8')
 print(target,target.stat().st_size)
 
