@@ -1,0 +1,7 @@
+segment,model,arrivals,brier,signed_coverage,coverage_pct,median_allow_min
+Direct,M0,2464278,0.25004,91.26,91.26,98.0
+Direct,M1,2464278,0.21801,90.12,90.12,76.0
+Direct,M2,2464278,0.12803,87.95,88.52,53.0
+Fallback,M0,235548,0.24988,79.18,79.18,99.0
+Fallback,M1,235548,0.22186,87.22,87.22,162.0
+Fallback,M2,235548,0.22186,87.22,87.22,162.0

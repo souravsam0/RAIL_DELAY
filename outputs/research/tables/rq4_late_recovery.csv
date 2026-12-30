@@ -1,0 +1,3 @@
+sample,runs,signed_delay_fell_pct,late_at_80,late_at_80_pct,back_on_time_pct,still_late_pct,med_late_minutes_recovered
+All three points,194175,80.63,112445,57.91,49.76,50.24,21.0
+Also paired in RQ2,139612,79.93,86358,61.86,50.58,49.42,22.0

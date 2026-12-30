@@ -1,0 +1,7 @@
+segment,model,arrivals,brier,signed_coverage,coverage_pct,median_allow_min
+intermediate,M0,2482501,0.24996,89.97,89.97,98.0
+intermediate,M1,2482501,0.21954,89.8,89.8,80.0
+intermediate,M2,2482501,0.13912,87.81,88.29,64.0
+terminus,M0,217325,0.25071,92.91,92.91,98.0
+terminus,M1,217325,0.20467,90.6,90.6,75.0
+terminus,M2,217325,0.10315,88.79,89.65,23.0

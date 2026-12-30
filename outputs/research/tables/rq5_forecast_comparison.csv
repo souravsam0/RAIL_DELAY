@@ -1,0 +1,6 @@
+Method,Evaluated Arrivals,Brier Score,P90 Signed Cov (%),P90 Clamped Cov (%),Median Allowance (min)
+M0 — Overall (all arrivals),2661341,0.2501,90.7,90.7,98.0
+M1 — Group (category x dur),2661341,0.218,90.08,90.08,77.0
+M2 — Train-station (with fallback),2661341,0.134,87.09,87.17,37.0
+M2 — Direct history only (N>=10),2469046,0.1272,87.1,87.19,34.2
+M1 — On direct-M2 subset,2469046,0.2178,90.32,90.32,75.0

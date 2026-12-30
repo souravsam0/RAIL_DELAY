@@ -1,0 +1,4 @@
+segment,model,arrivals,brier,signed_coverage,coverage_pct,median_allow_min
+All,M0,2699826,0.25002,90.21,90.21,98.0
+All,M1,2699826,0.21835,89.86,89.86,78.0
+All,M2,2699826,0.13622,87.88,88.4,60.0

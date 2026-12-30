@@ -1,0 +1,23 @@
+# Raw & cached datasets (auto-downloaded from Hugging Face)
+data/
+rail_cache/
+.cache/
+
+# Scratch / temporary build files
+tmp/
+output/
+
+# Large DuckDB databases & intermediate Parquet tables (>25-320 MB)
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+duckdb_temp/
+*.parquet
+outputs/smoke/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

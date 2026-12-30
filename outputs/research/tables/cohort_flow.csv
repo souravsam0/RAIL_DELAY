@@ -1,0 +1,5 @@
+cohort,runs,services,stops,retained_pct
+"Paired cohort >=80% cov (RQ2, RQ3)",177699,6408,3687469.0,100.0
+All runs in study window,465272,11006,8848437.0,261.83152409411423
+Terminal cohort (RQ1),438630,10778,8306494.0,246.83875542349705
+Completed & contiguous seq,438708,10778,8311369.0,246.8826498742255

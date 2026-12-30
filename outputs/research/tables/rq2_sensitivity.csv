@@ -1,0 +1,6 @@
+spec,runs,term_pct,inter_pct,gap_pp,one_in_five_pct
+60% coverage (run-weighted),255947,68.79,49.47,19.32,59.58
+80% coverage (run-weighted),177699,68.18,46.74,21.43,66.24
+100% coverage (run-weighted),91589,69.81,49.82,19.99,63.01
+80% cov & >=5 obs halts (run-weighted),165349,67.47,45.09,22.38,69.34
+80% cov (equal-stop weighted inter),177699,68.18,40.66,27.52,

@@ -1,0 +1,4 @@
+level,n_obs,median_delay_min,p90_delay_min
+Terminal (run-weighted),177699,4.0,113.0
+Intermediate (stop-weighted),3140884,21.0,118.0
+Distribution of per-run intermediate medians,177699,17.5,90.0

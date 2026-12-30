@@ -1,0 +1,2 @@
+n_runs,med_d60,med_d80,med_d_term,p75_d60,p75_d80,p75_d_term,p90_d60,p90_d80,p90_d_term,med_delta_earlier,med_delta_final,pct_rec_earlier,pct_rec_final,med_rate_earlier_hr,med_rate_final_hr
+194175,18.0,20.0,4.0,45.0,50.0,28.0,102.0,118.0,104.0,2.0,-15.0,40.07,80.63,1.89,-12.0

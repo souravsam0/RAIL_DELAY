@@ -1,0 +1,6 @@
+RQ,Final evidence sentence
+RQ1,"For 2026-10-15 to 2026-12-11 (Mail/Express proxy), 71.67% of 133,154 eligible runs finished within 15 minutes."
+RQ2,"Terminal and average intermediate punctuality differed by +21.43 percentage points (68.18% vs. 46.74%) on the same 177,699 journeys."
+RQ3,"The largest absolute gap among eligible groups occurred in MEX (12-<24h), with rates of 76.69% (terminal) and 42.10% (intermediate)."
+RQ4,"On the final observed stretch (P80 -> Terminus), 80.63% of 194,175 eligible runs recorded lower signed delay, with a median signed change of -15.0 minutes."
+RQ5,"On later journeys, M2 (Train-station with fallback) achieved a Brier score of 0.1362, and the proposed planning allowance covered 88.40% of arrivals."
